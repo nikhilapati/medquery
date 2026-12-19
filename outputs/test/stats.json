@@ -1,0 +1,8 @@
+{
+  "n_docs": 10000,
+  "n_questions": 1000,
+  "n_dev": 200,
+  "n_test": 800,
+  "n_distractors": 9000,
+  "seed": 42
+}

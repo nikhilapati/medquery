@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+outputs/cache/
+outputs/run/
+outputs/demo*/
+.venv/
+.ipynb_checkpoints/
+medquery_results.zip

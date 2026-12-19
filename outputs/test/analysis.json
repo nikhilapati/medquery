@@ -1,0 +1,141 @@
+{
+  "overlap_buckets": {
+    "<50%": 83,
+    "50-70%": 229,
+    "70-85%": 250,
+    ">=85%": 238
+  },
+  "recall1_by_bucket": {
+    "bm25": {
+      "<50%": 0.4578313253012048,
+      "50-70%": 0.7991266375545851,
+      "70-85%": 0.916,
+      ">=85%": 0.9621848739495799
+    },
+    "bge-m3": {
+      "<50%": 0.7228915662650602,
+      "50-70%": 0.8995633187772926,
+      "70-85%": 0.956,
+      ">=85%": 0.957983193277311
+    },
+    "hybrid": {
+      "<50%": 0.5783132530120482,
+      "50-70%": 0.8908296943231441,
+      "70-85%": 0.952,
+      ">=85%": 0.9789915966386554
+    }
+  },
+  "top5": {
+    "both": 740,
+    "bm25_only": 10,
+    "bge_only": 40,
+    "neither": 10
+  },
+  "top1": {
+    "bm25_better": 37,
+    "bge_better": 103,
+    "tie": 660
+  },
+  "examples_bge_wins": [
+    {
+      "qid": "19106867",
+      "question": "The Main Gate Syndrome: a new format in mass-casualty victim \"surge\" management?",
+      "bm25_rank": null,
+      "bge_rank": 1,
+      "overlap": 0.0,
+      "abstract_start": "Recent suicide bombings pose the novel problem for Trauma Centers of the massive simultaneous arrival of many gravely wounded patients. We report the experience of the French-German Military Trauma Gr"
+    },
+    {
+      "qid": "18540901",
+      "question": "Transient tachypnea of the newborn (TTN): a role for polymorphisms in the beta-adrenergic receptor (ADRB) encoding genes?",
+      "bm25_rank": 37,
+      "bge_rank": 1,
+      "overlap": 0.09,
+      "abstract_start": "DNA was collected for genotyping from 73 term newborns suffering from TTN and 55 healthy controls from a Caucasian cohort. TTN infants were more likely to be male (70% vs. 49%; p<0.05), had a lower me"
+    },
+    {
+      "qid": "24139705",
+      "question": "Telemedicine and type 1 diabetes: is technology per se sufficient to improve glycaemic control?",
+      "bm25_rank": null,
+      "bge_rank": 2,
+      "overlap": 0.09,
+      "abstract_start": "Each patient received a smartphone with an insulin dose advisor (IDA) and with (G3 group) or without (G2 group) the telemonitoring/teleconsultation function. Patients were classified as \"high users\" i"
+    },
+    {
+      "qid": "12221908",
+      "question": "The HELPP syndrome--evidence of a possible systemic inflammatory response in pre-eclampsia?",
+      "bm25_rank": null,
+      "bge_rank": 1,
+      "overlap": 0.12,
+      "abstract_start": "The principal causes of morbidity and mortality during pregnancy in Mexico, are preeclampsia/eclampsia, obstetric hemorrhage and puerperium complications; this is, 62% of maternal deaths in last years"
+    }
+  ],
+  "examples_bm25_wins": [
+    {
+      "qid": "24434052",
+      "question": "Are we seeing the effects of public awareness campaigns?",
+      "bm25_rank": 4,
+      "bge_rank": null,
+      "overlap": 0.4,
+      "abstract_start": "The last 20 years has seen a marked improvement in skin cancer awareness campaigns. We sought to establish whether this has affected the presenting Breslow thickness of malignant melanoma in the South"
+    },
+    {
+      "qid": "27136599",
+      "question": "Is it safe to perform rectal anastomosis in gynaecological debulking surgery without a diverting stoma?",
+      "bm25_rank": 1,
+      "bge_rank": 19,
+      "overlap": 0.4,
+      "abstract_start": "Patient data were retrospectively collected from a database for gynaecological cancer procedures carried out between January 2013 and July 2015. All patients who underwent a colorectal resection durin"
+    },
+    {
+      "qid": "17062225",
+      "question": "Thoracic and thoracoabdominal aneurysm repair: is reimplantation of spinal cord arteries a waste of time?",
+      "bm25_rank": 5,
+      "bge_rank": 6,
+      "overlap": 0.4,
+      "abstract_start": "The impact of different strategies for management of intercostal and lumbar arteries during repair of thoracic and thoracoabdominal aortic aneurysms (TAA/A) on the prevention of paraplegia remains poo"
+    },
+    {
+      "qid": "24946973",
+      "question": "Is oncoplastic surgery a contraindication for accelerated partial breast radiation using the interstitial multicatheter brachytherapy method?",
+      "bm25_rank": 1,
+      "bge_rank": 10,
+      "overlap": 0.42,
+      "abstract_start": "To evaluate accelerated partial breast irradiation (APBI) in patients after oncoplastic surgery for early breast cancer. A retrospective analysis of 136 breasts of 134 patients, who received breast-co"
+    }
+  ],
+  "examples_both_fail": [
+    {
+      "qid": "23831910",
+      "question": "Double balloon enteroscopy: is it efficacious and safe in a community setting?",
+      "bm25_rank": null,
+      "bge_rank": null,
+      "overlap": 0.0,
+      "abstract_start": "From March 2007 to January 2011, 88 DBE procedures were performed on 66 patients. Indications included evaluation anemia/gastrointestinal bleed, small bowel IBD and dilation of strictures. Video-capsu"
+    },
+    {
+      "qid": "18359123",
+      "question": "Is it better to be big?",
+      "bm25_rank": null,
+      "bge_rank": null,
+      "overlap": 0.0,
+      "abstract_start": "Swedish hospital mergers seem to stem from a conviction among policy makers that bigger hospitals lead to lower average costs and improved clinical outcomes. The effects of mergers in the form of mult"
+    },
+    {
+      "qid": "20064872",
+      "question": "Can the prognosis of polymyalgia rheumatica be predicted at disease onset?",
+      "bm25_rank": null,
+      "bge_rank": 79,
+      "overlap": 0.0,
+      "abstract_start": "To identify the features of PMR that may predict the duration of steroid therapy, the occurrence of relapses and the late development of GCA. Prospective cohort study of 176 patients with PMR, followe"
+    },
+    {
+      "qid": "11296674",
+      "question": "Prostatic syndrome and pleural effusion: are they different diseases?",
+      "bm25_rank": null,
+      "bge_rank": 75,
+      "overlap": 0.0,
+      "abstract_start": "To report an uncommon association of prostate and lung cancer. The characteristics of both tumors, their association with tumors in other sites and the time of presentation are analyzed. Both tumors w"
+    }
+  ]
+}
